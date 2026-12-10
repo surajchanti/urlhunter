@@ -2,7 +2,7 @@
 """
 urlhunter — multi-engine URL discovery and organization.
 
-v1.0.3
+v1.0.0
 
 Sources:
   - katana    (active crawler, browser-free)
@@ -29,7 +29,7 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, unquote
 
-__version__ = "1.0.3"
+__version__ = "1.0.0"
 
 # ============================================================
 # Engine metadata
